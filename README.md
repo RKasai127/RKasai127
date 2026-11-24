@@ -70,7 +70,7 @@ Grounded in backend, I want to grow into an engineer who delivers business impac
 ### Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [ルンバにAIとの付き合い方を教えてもらった](https://zenn.dev/ryokasai/articles/robot-vacuum-and-ai)
 - [Museを使ってみたら日々の技術ニュースキャッチアップが楽になった](https://zenn.dev/ryokasai/articles/99a9bc244fcf24)
 - [HTTPヘッダーまとめてみた](https://zenn.dev/ryokasai/articles/e646b7aa9b7558)
-- [AI時代のセキュリティ設計について考えてみた](https://zenn.dev/ryokasai/articles/4489f8683b8e8f)
 <!-- BLOG-POST-LIST:END -->
