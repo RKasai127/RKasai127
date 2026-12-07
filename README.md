@@ -7,39 +7,11 @@
   </picture>
 </a>
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="20" alt="Sparkles" /> **Backend Engineer** | Python / TypeScript <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="20" alt="Sparkles" />
-
-5 years in software development (3 full-stack, 2 backend) — building FastAPI backends for membership services with 1M+ members.
+Backend Engineer | Python / TypeScript
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rkasai.dev-0E75B6?style=for-the-badge)](https://rkasai.dev/)
 
 </div>
-
-## About Me
-
-- **Development** — Building APIs (FastAPI) and batch jobs (Python) for membership services with 1M–2M members
-  - APIs handling personal data: address changes, account deletion, and third-party age-verification integrations
-- **Quality** — Added ~300 unit tests for our custom Auth0 Actions, wired them into CI, and maintain 97%+ coverage
-- **Release** — Owned production releases on Heroku (Pipelines promote) and AWS (CI/CD), from coordinating release schedules with clients and other teams to verifying production after each release
-- **Infrastructure** — Built and released a new development environment on AWS in 2–3 weeks (including research) by extending existing CloudFormation templates
-  - Used AI tools to draft the setup procedure
-- **Team** — Currently Project Lead (sub-leader) of the development team
-  - Improving team productivity through code reviews and progress management
-  - Facilitating the team's daily stand-ups and progress meetings with clients
-  - Mentoring new graduates
-
-## What I Enjoy
-
-I just like making things, and honestly I enjoy the "what should I build next?" phase just as much. Most of my side projects start with "this is annoying, let me fix it," like these two:
-
-- [xlreset](https://github.com/RKasai127/xlreset) (PyPI) — Resets every Excel sheet to cell A1 at 100% zoom
-- [vscode-autoconfig](https://github.com/RKasai127/vscode-autoconfig) (npm) — Generates VS Code settings from your project's dependencies
-
-My favorite part comes after shipping: people actually use it, tell me what they want, and I keep making it better. And I'd much rather build with a team than alone. Throwing ideas around and building stuff together is the most fun part of the job.
-
-## Where I'm Headed
-
-Grounded in backend, I want to grow into an engineer who delivers business impact — expanding across frontend, infrastructure, and security, and building better products together with a team.
 
 ## Tech Stack
 
