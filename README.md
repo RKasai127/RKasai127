@@ -42,7 +42,7 @@ Backend Engineer | Python / TypeScript
 ### Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Nishikaに入社しました～なんで入社したの編～](https://zenn.dev/team_nishika/articles/530ec64e1300d2)
 - [ルンバにAIとの付き合い方を教えてもらった](https://zenn.dev/ryokasai/articles/robot-vacuum-and-ai)
 - [Museを使ってみたら日々の技術ニュースキャッチアップが楽になった](https://zenn.dev/ryokasai/articles/99a9bc244fcf24)
-- [HTTPヘッダーまとめてみた](https://zenn.dev/ryokasai/articles/e646b7aa9b7558)
 <!-- BLOG-POST-LIST:END -->
